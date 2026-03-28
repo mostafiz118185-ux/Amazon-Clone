@@ -1,2 +1,2 @@
 # Amazon-Clone
-This is my first learning project.
+This is my first learning project. djd
